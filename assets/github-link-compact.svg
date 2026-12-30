@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="69" viewBox="0 0 64 69" role="img" aria-label="GitHub ↗">
+<svg id="dark" xmlns="http://www.w3.org/2000/svg" width="51" height="69" viewBox="0 0 51 69" role="img" aria-label="GitHub ↗">
+<style>:target text{fill:#58a6ff}:target path{stroke:#58a6ff}</style>
 <text x="0" y="62" font-family="Arial, sans-serif" font-size="12" fill="#0969da" textLength="37" lengthAdjust="spacingAndGlyphs">GitHub</text>
 <path d="M41 61 47 55M41 55h6v6" fill="none" stroke="#0969da" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
